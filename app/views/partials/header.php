@@ -8,8 +8,8 @@
         <li>
             <a href="javascript:;">Admin</a>
             <ul class="nav">
-                <li><a href="/admin/produit">Produits</a></li>
-                <li><a href="/admin/categorie">Catégories</a></li>
+                <li><a href="/admin/produits">Produits</a></li>
+                <li><a href="/admin/categories">Catégories</a></li>
             </ul>
         </li>
 </ul>
