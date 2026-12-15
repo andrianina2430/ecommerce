@@ -6,11 +6,12 @@ function e($valeur): string
 
 function page(string $vue, array $donnees = [], string $titre = 'Hexashop', ?string $scripts = null): void
 {
-    Flight::render('partials/header', [], 'header');
-    Flight::render('partials/footer', [], 'footer');
+    $categories = list_categories();
+    Flight::render('partials/header', ['categories' => $categories], 'header');
+    Flight::render('partials/footer', ['categories' => $categories], 'footer');
     Flight::render($vue, $donnees, 'contenu');
     if ($scripts) {
-        Flight::render($scripts, $donnees, 'scripts'); 
+        Flight::render($scripts, $donnees, 'scripts');
     }
     Flight::render('layout', ['titre' => $titre]);
 }
